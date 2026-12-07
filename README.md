@@ -1,74 +1,137 @@
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=adtkre&label=Profile%20views&color=e178c3&style=flat" alt="adtkre" /> 
-</p> 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&pause=1000&color=fdf6fb&center=true&vCenter=true&width=1000&lines=+Hi+there,+I'm+Aditi+Kishore+" alt="Big Header SVG" />
-</p>
+# Aditi Kishore
 
+<sub>*Sipping Litchi juice*</sub>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2700&pause=1000&color=efb7df&center=true&vCenter=true&width=1000&lines=I+am+a+CSE+student;Building+whimsical+tools+%26+cute+tech;Pixels,+Pastel+UI,+Peaceful+code" alt="Typing SVG" />
-</p>
+<table align="right" width="220">
+  <tr>
+    <th colspan="2" align="center">Aditi Kishore</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/Adtkre.png" width="90" alt="Aditi Kishore"/>
+      <br/>
+      <sub><i>Adtkre</i></sub>
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2">Personal information</th>
+  </tr>
+  <tr>
+    <td width="85"><b>Born</b></td>
+    <td width="135">India</td>
+  </tr>
+  <tr>
+    <td><b>Username</b></td>
+    <td><a href="https://github.com/Adtkre">Adtkre</a></td>
+  </tr>
+  <tr>
+    <td><b>Pronouns</b></td>
+    <td>She/her</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Developer</td>
+  </tr>
+  <tr>
+    <td><b>Known for</b></td>
+    <td>ZORA, Tappy, Kisha</td>
+  </tr>
+  <tr>
+    <th colspan="2">Links</th>
+  </tr>
+  <tr>
+    <td><b>Website</b></td>
+    <td><a href="https://adtkishore-portfolio.vercel.app/">Portfolio</a></td>
+  </tr>
+  <tr>
+    <td><b>GitHub</b></td>
+    <td><a href="https://github.com/Adtkre">@Adtkre</a></td>
+  </tr>
+</table>
 
-<img src="doll.gif.gif" 
-     align="right" 
-     width="300" 
-     style="margin-left: 20px; margin-top: -400px;"
-     alt="Pastel Aesthetic GIF" />
+> *This article is about the developer Aditi Kishore. For her software projects, see [GitHub repositories](https://github.com/Adtkre?tab=repositories).*
 
+**Aditi Kishore** (known online as **Adtkre**) is an Indian computer science student and developer whose work spans web development, mobile applications, desktop software and artificial intelligence.
 
-### Socials:
-<p align="left">
-  <a href="https://www.github.com/Adtkre" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" />
-    </picture>
-  </a>
+Her projects include menstrual health tracking applications, remote desktop control tools, AI-powered desktop assistants, file-processing utilities and financial market data automation.
 
-  <a href="http://www.instagram.com/havea.capture" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" alt="Instagram" title="Instagram" />
-    </picture>
-  </a>
-  <a href="https://www.linkedin.com/in/aditi-kishore-729836320/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="Instagram" title="Instagram" />
-    </picture>
-  </a>
-</p>
+Her development interests revolve around *pixels, pastel UIs, and peaceful code.*
 
+## Contents
 
+1. [Technical skills](#technical-skills)
+2. [Projects](#projects)
 
+## Technical skills
 
-### Skills:
-<p align="left">
-  <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" title="C"/></a>
-  <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" title="C++"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" title="JavaScript"/></a>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python"/></a>
-  <a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" title="Dart"/></a>
-  <a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" title="Flutter"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" title="HTML5"/></a>
-  <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" title="CSS3"/></a>
-  <a href="https://flask.palletsprojects.com/en/3.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" title="Flask"/></a>
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" title="Node.js"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" title="Git"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" title="Docker"/></a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" title="Figma"/></a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" width="36" height="36" alt="VS Code" title="VS Code"/></a>
-</p>
+| Category | Technologies |
+|:---|:---|
+| Programming languages | C, C++, Python, JavaScript, Dart |
+| Web technologies | HTML, CSS |
+| Frameworks and platforms | Flutter, Node.js, Flask |
+| Databases | PostgreSQL |
+| Development tools | Git, GitHub, Docker, Figma |
 
-### GitHub Stats:
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Adtkre&theme=jolly&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Projects
 
+The following projects are featured on Aditi's GitHub profile.
 
+### Kisha
 
+<sub>WEB APPLICATION · HTML</sub>
 
+A menstrual health and period-tracking application designed to help users record and monitor their menstrual cycles.
 
+- **Platform:** Web
+- **Language:** HTML
+- **Repository:** [Kisha](https://github.com/Adtkre/Kisha)
 
+### Tappy
+
+<sub>REMOTE DEVICE CONTROL · DART</sub>
+
+A remote-control application that allows users to control their laptop through their smartphone using Flutter and Python.
+
+- **Platform:** Mobile and desktop
+- **Language:** Dart
+- **Repository:** [Tappy](https://github.com/Adtkre/tappy)
+
+### ZORA
+
+<sub>ARTIFICIAL INTELLIGENCE · PYTHON</sub>
+
+A floating AI desktop assistant built using Python and OpenAI technologies.
+
+- **Platform:** Desktop
+- **Language:** Python
+- **Repository:** [ZORA](https://github.com/Adtkre/ZORA)
+
+### Slate Studio
+
+<sub>FILE PROCESSING · DART</sub>
+
+An all-in-one toolkit for image conversion, image compression, PDF conversion and PDF compression.
+
+- **Language:** Dart
+- **Repository:** [Slate Studio](https://github.com/Adtkre/slate-studio)
+
+### NSE-bot
+
+<sub>FINANCIAL DATA AUTOMATION · PYTHON</sub>
+
+A Discord bot designed to fetch National Stock Exchange Futures and Options open interest data.
+
+- **Language:** Python
+- **Repository:** [NSE-bot](https://github.com/Adtkre/NSE-bot)
+
+### Project overview
+
+| Project | Domain | Technology |
+|:---|:---|:---|
+| Kisha | Menstrual health | HTML |
+| Tappy | Remote device control | Dart, Python |
+| ZORA | Artificial intelligence | Python, OpenAI |
+| Slate Studio | File processing | Dart |
+| NSE-bot | Financial data automation | Python |
+
+<sub>*This page was last updated on 7 December 2026.*</sub>
